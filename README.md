@@ -2,6 +2,12 @@
 
 An IntelliJ IDEA progress bar plugin featuring a pixel-art wheelchair Yasuo animation, independent frame timing, adaptive turquoise gradients for light and dark themes, and high-contrast sprite outlines.
 
+## Preview
+
+![Hasagi Progress Bar using the current C palette in light and dark IntelliJ IDEA themes](docs/images/hasagi-progress-bar-preview.png)
+
+*Current C palette — light theme (top), dark theme (bottom).*
+
 ## Features
 
 - Three-frame pixel-art animation running at about two complete loops per second.
