@@ -1,0 +1,27 @@
+README.md
+  s_5429c7577a856c::t_26d60bbfd11f96 1-120
+gradle/wrapper/gradle-wrapper.properties
+  s_5429c7577a856c::t_f7a18446c8cea4 1-10
+gradlew
+  s_5429c7577a856c::t_4837b928adc636 1-248
+gradlew.bat
+  s_5429c7577a856c::t_5f7438348f213a 1-82
+src/main/resources/META-INF/pluginIcon.svg
+  s_5429c7577a856c::t_c0967f7e05bb80 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "f1e6d7c7c8610935e01684f904628c656a22df3e",
+  "prompts": {},
+  "sessions": {
+    "s_5429c7577a856c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdae1-d6f4-7763-827f-7cd9b417c543",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "zhuang.ma <3602384@qq.com>"
+    }
+  }
+}
