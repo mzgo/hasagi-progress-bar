@@ -1,0 +1,22 @@
+<idea-plugin require-restart="true">
+    <id>com.tclx.hasagi.progressbar</id>
+    <name>Hasagi Progress Bar</name>
+    <vendor>zhuang.ma</vendor>
+
+    <description><![CDATA[
+        Adds a lightweight, animated wheelchair swordsman sprite to IntelliJ IDEA progress bars
+        with an adaptive turquoise gradient track and a high-contrast sprite outline while preserving
+        native component lifecycle, progress semantics, fallback behavior, and accessibility.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <applicationListeners>
+        <listener class="com.tclx.hasagi.progressbar.HasagiProgressBarListener"
+                  topic="com.intellij.ide.ui.LafManagerListener"
+                  activeInHeadlessMode="false"/>
+        <listener class="com.tclx.hasagi.progressbar.HasagiProgressBarListener"
+                  topic="com.intellij.openapi.application.ApplicationActivationListener"
+                  activeInHeadlessMode="false"/>
+    </applicationListeners>
+</idea-plugin>
